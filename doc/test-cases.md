@@ -6,6 +6,8 @@ Run `scripts/check.sh`.
 
 Expected: shell syntax, chart structure, templates, required defaults, web assets, and safe nginx route policy pass.
 
+CI also runs the mock-backed web gateway integration and a high/critical vulnerability gate.
+
 ## TC-SVC-010 Chart Default Render
 
 Render the chart with defaults.

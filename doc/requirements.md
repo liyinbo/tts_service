@@ -26,6 +26,8 @@ The chart must own portable Deployments, Services, probes, application configura
 
 CI must publish versioned web images and versioned OCI charts traceable to a Git revision. Consumers must be able to pin image digests and chart versions without using `latest`.
 
+Release images must include build provenance and an SBOM. The chart must be consumed by OCI digest; signature enforcement is deferred until the deployment platform manages verification keys.
+
 ### REQ-SVC-006 Privacy
 
 Model weights, private voice samples, embeddings, credentials, generated private audio, and kubeconfigs must not be committed or embedded in published artifacts.
