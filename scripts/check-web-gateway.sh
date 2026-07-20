@@ -18,7 +18,7 @@ docker run --rm -d --name "${api_container}" --network "${network}" --network-al
   -v "$PWD/tests/mock_api.py:/mock_api.py:ro" python:3.12-alpine python /mock_api.py >/dev/null
 docker run --rm -d --name "${web_container}" --network "${network}" -p 18082:8080 tts-service-web:check >/dev/null
 
-curl --retry 15 --retry-connrefused --retry-delay 1 -fsS http://127.0.0.1:18082/ | grep -q 'Realtime speech studio'
+curl --retry 15 --retry-all-errors --retry-delay 1 -fsS http://127.0.0.1:18082/ | grep -q 'Realtime speech studio'
 curl --retry 15 --retry-all-errors --retry-delay 1 -fsS http://127.0.0.1:18082/health | grep -q 'ok'
 curl -fsS http://127.0.0.1:18082/v1/models | grep -q 'mock-tts'
 curl -fsS http://127.0.0.1:18082/v1/audio/voices | grep -q 'voices'
