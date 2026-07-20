@@ -23,3 +23,4 @@ The repository has published its first validated immutable release for the appli
 
 - Validate packaging and publish the first release artifacts.
 - Pin the release from `gpu_ops` and complete its runtime acceptance gates.
+- Publish `v0.1.3` as the forward version for an actual `v0.1.3` to `v0.1.2` GitOps rollback test.
