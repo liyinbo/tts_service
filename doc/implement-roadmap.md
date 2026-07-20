@@ -15,9 +15,9 @@
 
 ## Phase 3: Verification and Release
 
-- [ ] Pass static, chart render, route-safety, and container checks.
-- [ ] Publish the first immutable web image and OCI chart.
-- [ ] Record published versions and digests in status.
+- [x] Pass static, chart render, route-safety, and container checks.
+- [x] Publish the first immutable web image and OCI chart.
+- [x] Record published versions and digests in status.
 
 ## Phase 4: Cluster Migration
 
