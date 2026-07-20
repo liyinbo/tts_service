@@ -23,4 +23,4 @@
 
 - [x] Validate the chart using the `gpu_ops` production values.
 - [x] Complete the single-owner Helm cutover and acceptance tests in `gpu_ops`.
-- [ ] Confirm rollback and post-cutover soak evidence.
+- [x] Confirm rollback and post-cutover soak evidence.
