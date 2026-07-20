@@ -1,0 +1,6 @@
+apiVersion: v2
+name: tts-service
+description: Qwen3 TTS API and web gateway
+type: application
+version: 0.1.0
+appVersion: "0.1.0"
