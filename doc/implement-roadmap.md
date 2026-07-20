@@ -21,6 +21,6 @@
 
 ## Phase 4: Cluster Migration
 
-- [ ] Validate the chart using the `gpu_ops` production values.
-- [ ] Complete the single-owner Helm cutover and acceptance tests in `gpu_ops`.
+- [x] Validate the chart using the `gpu_ops` production values.
+- [x] Complete the single-owner Helm cutover and acceptance tests in `gpu_ops`.
 - [ ] Confirm rollback and post-cutover soak evidence.

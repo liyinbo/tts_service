@@ -21,6 +21,11 @@ The repository has published its first validated immutable release for the appli
 
 ## Open Items
 
-- Validate packaging and publish the first release artifacts.
-- Pin the release from `gpu_ops` and complete its runtime acceptance gates.
-- Publish `v0.1.3` as the forward version for an actual `v0.1.3` to `v0.1.2` GitOps rollback test.
+- Complete and record the final `gpu_ops` soak gate.
+
+## Migration Evidence
+
+- Production cutover from legacy Kustomize workloads to Helm: pass using a suspended single-owner handoff.
+- `gpu_ops` runtime acceptance suite on chart `0.1.2`: pass.
+- Forward upgrade to `0.1.3`, GitOps rollback to `0.1.2`, and return to `0.1.3`: pass without changing the existing PVC identity.
+- GitHub Actions run `29721344193`: pass for static/chart checks, mock-backed gateway API/route checks, high/critical vulnerability scan, and kind-backed Helm install/upgrade checks.
